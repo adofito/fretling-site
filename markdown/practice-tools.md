@@ -151,13 +151,14 @@ channel, how much gain, buffer size and sample rate — lives in the [input cons
 in the top bar, because the tuner and Live Detect listen through the same input and none of
 it needs a model loaded.
 
-- **Model** — pick a starter profile — *Starter Clean (A1)*, *Starter Clean (A2)*,
-  *Starter Acoustic*, *Starter Warm* or *Starter Crunch* — or **Load .nam…** to use your
-  own. A badge names the generation of the loaded model, and if a file uses a newer NAM
+- **Model** — pick a preset — *Clean*, *Overdrive*, *Distortion* or *Acoustic* — or
+  **Load .nam…** to use your own. A badge names the generation of the loaded model, and if a file uses a newer NAM
   format than Fretling fully supports, or carries built-in controls Fretling cannot set yet,
   the panel says so instead of sounding wrong in silence. A `.nam` file you load is copied
   into Fretling's own storage, so the model is still there after a relaunch even if you have
-  since moved or deleted the file you loaded it from.
+  since moved or deleted the file you loaded it from. Every model copied in this way is listed
+  in the **Model** menu under **Your Models**, below the presets, so going back to one is a
+  single pick.
 - **Monitor / Stop** — starts and stops live monitoring. Stopping genuinely releases the
   microphone; a loop that is playing keeps playing.
 - **Output gain** — level out of the amp path.

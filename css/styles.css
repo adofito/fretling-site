@@ -1495,6 +1495,7 @@ body[data-page="home"]      { --page-accent: var(--f-accent-app); }
 body[data-page="guide"]     { --page-accent: var(--f-accent-intent); }
 body[data-page="modes"]     { --page-accent: var(--f-accent-mode); }
 body[data-page="fretboard"] { --page-accent: var(--f-accent-note); }
+body[data-page="gestures"]  { --page-accent: var(--f-accent-note); }
 body[data-page="tools"]     { --page-accent: var(--f-accent-looper); }
 body[data-page="settings"]  { --page-accent: var(--f-accent-app); }
 body[data-page="privacy"]   { --page-accent: var(--f-accent-chord); }
@@ -2362,7 +2363,7 @@ th:last-child, td:last-child { padding-right: 0; }
    ============================================================ */
 
 :root {
-  /* The icon's field, #425079 (Pianoling/Assets.xcassets/AppIcon, sampled). 7.4:1 on the canvas. */
+  /* The placeholder icon's indigo, #425079, kept as the accent after the icon changed (2026-12-04). 7.4:1 on the canvas. */
   --p-accent: #425079;
 }
 @media (prefers-color-scheme: dark) {

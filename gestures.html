@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestures – Fretling</title>
+  <meta name="description" content="The Fretling gestures with no button of their own: folding and moving a panel, resetting a slider, sliding the fret window, holding a note, and painting the drum sequencer.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Fretling">
+  <meta property="og:title" content="Gestures – Fretling">
+  <meta property="og:description" content="The Fretling gestures with no button of their own: folding and moving a panel, resetting a slider, sliding the fret window, holding a note, and painting the drum sequencer.">
+  <meta property="og:url" content="https://www.fretling.app/gestures.html">
+  <meta property="og:image" content="https://www.fretling.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.fretling.app/og-image.png">
+  <link rel="canonical" href="https://www.fretling.app/gestures.html">
+  <link rel="alternate" hreflang="en" href="https://www.fretling.app/gestures.html">
+  <link rel="alternate" hreflang="es-419" href="https://www.fretling.app/es/gestures.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.fretling.app/gestures.html">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <meta name="theme-color" content="#faf7f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1a1a1a" media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    /* Mark scripting on, and apply the stored appearance before first paint. */
+    (function () {
+      document.documentElement.className += " js";
+      try {
+        var pref = localStorage.getItem("fretling-theme");
+        if (pref === "light" || pref === "dark") {
+          document.documentElement.setAttribute("data-theme", pref);
+        }
+      } catch (e) { /* private mode */ }
+    })();
+  </script>
+</head>
+<body data-page="gestures">
+  <a href="#main" class="skip-link">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <svg class="brand-mark" width="26" height="20" viewBox="0 0 26 20" aria-hidden="true" focusable="false">
+          <line class="bm-string" x1="3" y1="5" x2="26" y2="5"/>
+          <line class="bm-string" x1="3" y1="10" x2="26" y2="10"/>
+          <line class="bm-string" x1="3" y1="15" x2="26" y2="15"/>
+          <line class="bm-fret" x1="10" y1="2.5" x2="10" y2="17.5"/>
+          <line class="bm-fret" x1="17" y1="2.5" x2="17" y2="17.5"/>
+          <line class="bm-fret" x1="24" y1="2.5" x2="24" y2="17.5"/>
+          <line class="bm-nut" x1="3" y1="2" x2="3" y2="18"/>
+          <circle class="bm-dot-a" cx="6.5" cy="10" r="2.6"/>
+          <circle class="bm-dot-b" cx="13.5" cy="5" r="2.6"/>
+          <circle class="bm-dot-c" cx="20.5" cy="15" r="2.6"/>
+        </svg>
+        Fretling
+      </a>
+      <nav class="chip-nav" aria-label="Guide sections">
+        <ul>
+          <li><a href="guide.html" data-mark="guide">Guide</a></li>
+          <li><a href="learning-modes.html" data-mark="modes">Learning Modes</a></li>
+          <li><a href="fretboard.html" data-mark="fretboard">Fretboard</a></li>
+          <li><a href="practice-tools.html" data-mark="tools">Practice Tools</a></li>
+          <li><a href="settings.html" data-mark="settings">Settings</a></li>
+          <li><a href="free-and-pro.html" data-mark="pro">Free &amp; Pro</a></li>
+        </ul>
+      </nav>
+      <div class="header-controls">
+        <div class="theme-control" data-menu="theme">
+          <button type="button" class="theme-button" aria-haspopup="listbox" aria-expanded="false" aria-label="Appearance">
+            <span data-theme-label>System</span>
+            <svg class="chev" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="chip-menu chip-menu--end" role="listbox" aria-label="Appearance" hidden></div>
+        </div>
+        <a class="lang-switch" href="es/gestures.html" hreflang="es" lang="es" aria-label="Versión en español">Español</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <h1>Gestures</h1>
+    <p class="lede">Some of Fretling&rsquo;s controls have no button of their own: a double-click, a drag or a hold does the job. This page shows each one. A double-click on the Mac is a double-tap on iPad and iPhone.</p>
+
+    <nav class="toc" aria-label="Table of contents">
+      <h2>On this page</h2>
+      <ul>
+        <li><a href="#fold-a-panel">Fold a panel</a></li>
+        <li><a href="#move-a-panel">Move a panel</a></li>
+        <li><a href="#reset-a-slider">Reset a slider</a></li>
+        <li><a href="#fret-window">Slide the fret window</a></li>
+        <li><a href="#hold-a-note">Hold a note</a></li>
+        <li><a href="#drum-sequencer">Paint the drum sequencer</a></li>
+      </ul>
+    </nav>
+
+    <section class="section-card" id="fold-a-panel">
+      <h2>Fold a panel</h2>
+      <p>Double-click a panel&rsquo;s header to fold it to a one-row strip that keeps its main control and readout live. Double-click the strip&rsquo;s name to open it again. The chevron beside the close button does the same.</p>
+      <figure class="shot">
+        <img class="shot-light" src="screenshots/31-minimized-strips-light.webp"
+             width="1700" height="1262" loading="lazy" decoding="async"
+             alt="Several practice-tool panels folded to one-row strips stacked at the edge of the screen, each still showing its live readout.">
+        <img class="shot-dark" src="screenshots/31-minimized-strips-dark.webp"
+             width="1700" height="1262" loading="lazy" decoding="async"
+             alt="Several practice-tool panels folded to one-row strips stacked at the edge of the screen, each still showing its live readout.">
+        <figcaption class="figure-caption">Folded to strips: out of the way, still running.</figcaption>
+      </figure>
+    </section>
+
+    <section class="section-card" id="move-a-panel">
+      <h2>Move a panel</h2>
+      <p>Drag a panel by its header to move it out of the way. Each one remembers where you left it, and every header also carries a Reset position action for VoiceOver.</p>
+      <figure class="shot">
+        <img class="shot-light" src="screenshots/34-modules-studio-light.webp"
+             width="1936" height="1356" loading="lazy" decoding="async"
+             alt="The tuner and the metronome open side by side over the neck in the Studio finish: graphite enclosures with brushed-steel faceplates, the tuner reading a flat A and the metronome set to 120 BPM with the drum kit.">
+        <img class="shot-dark" src="screenshots/34-modules-studio-dark.webp"
+             width="1936" height="1356" loading="lazy" decoding="async"
+             alt="The tuner and the metronome open side by side over the neck in the Studio finish: graphite enclosures with brushed-steel faceplates, the tuner reading a flat A and the metronome set to 120 BPM with the drum kit.">
+        <figcaption class="figure-caption">The Studio finish, pinned on the light canvas.</figcaption>
+      </figure>
+    </section>
+
+    <section class="section-card" id="reset-a-slider">
+      <h2>Reset a slider</h2>
+      <p>Double-click any slider to put it back to its default. On the Mac, the slider&rsquo;s help tag names the default.</p>
+      <figure class="shot" style="--shot-max: 850px">
+        <img class="shot-light" src="screenshots/29-mixer-light.webp"
+             width="1700" height="1262" loading="lazy" decoding="async"
+             alt="The mixer panel with a strip for each voice, one of them muted so its badge is lit.">
+        <img class="shot-dark" src="screenshots/29-mixer-dark.webp"
+             width="1700" height="1262" loading="lazy" decoding="async"
+             alt="The mixer panel with a strip for each voice, one of them muted so its badge is lit.">
+        <figcaption class="figure-caption">The mixer, with the click muted — the badge reminds you why it is silent.</figcaption>
+      </figure>
+    </section>
+
+    <section class="section-card" id="fret-window">
+      <h2>Slide the fret window</h2>
+      <p>With Fret Range set to Limited, drag a tab to move that end of the window, or drag the fret numbers between the tabs to slide the whole window along the neck. Double-click a tab to open the window out to that end of the board.</p>
+      <figure class="shot">
+        <img class="shot-light" src="screenshots/18-fret-range-limiter-light.webp"
+             width="1936" height="636" loading="lazy" decoding="async"
+             alt="The neck with a framed position window over frets five through nine, its boundary frets marked as blue chips in the number row and the frets outside it dimmed and empty.">
+        <img class="shot-dark" src="screenshots/18-fret-range-limiter-dark.webp"
+             width="1936" height="636" loading="lazy" decoding="async"
+             alt="The neck with a framed position window over frets five through nine, its boundary frets marked as blue chips in the number row and the frets outside it dimmed and empty.">
+        <figcaption class="figure-caption">Fret Range set to Limited: the window framed on the neck, its boundaries named 5 and 9.</figcaption>
+      </figure>
+    </section>
+
+    <section class="section-card" id="hold-a-note">
+      <h2>Hold a note</h2>
+      <p>Press and hold a marker to sustain its note until you let go; a quick tap still rings for at least a second and a half. Sliding off a note stops it at once, the way lifting a fretting finger does.</p>
+      <p>On iPad and iPhone you can hold several notes at once to sound a chord, and slide along a string to move the sounding note with your finger.</p>
+    </section>
+
+    <section class="section-card" id="drum-sequencer">
+      <h2>Paint the drum sequencer</h2>
+      <ul>
+        <li>Tap an empty cell to arm it at full; double-tap a cell to clear it.</li>
+        <li>Drag up or down on a cell to raise or lower its level, or drag across the row to paint that level onto every cell you cross.</li>
+        <li>On the Mac, right-click a cell for Full, 75, 50, 25 or Off.</li>
+        <li>Right-click, or press and hold, a lane&rsquo;s name for Fill Row, Accent Beats or Clear Row.</li>
+      </ul>
+      <figure class="shot" style="--shot-max: 500px">
+        <img class="shot-light" src="screenshots/25-drum-sequencer-light.webp"
+             width="1496" height="1130" loading="lazy" decoding="async"
+             alt="The drum pattern editor with six lanes over a step grid, the fill of each lit cell showing how hard that hit lands.">
+        <img class="shot-dark" src="screenshots/25-drum-sequencer-dark.webp"
+             width="1496" height="1130" loading="lazy" decoding="async"
+             alt="The drum pattern editor with six lanes over a step grid, the fill of each lit cell showing how hard that hit lands.">
+        <figcaption class="figure-caption">The drum sequencer. Edits play live; Save keeps a pattern in your library.</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Fretling — Scale Tones and Chords. User guide for version 1.5.</p>
+      <p><a href="guide.html">Guide home</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="index.html">Home</a> &middot; <a href="mailto:fretlingapp@gmail.com?subject=Fretling%20support">Contact</a></p>
+    </div>
+  </footer>
+
+  <script src="js/site.js" defer></script>
+</body>
+</html>

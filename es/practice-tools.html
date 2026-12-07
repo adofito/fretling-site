@@ -243,7 +243,7 @@
 
       <p>El panel contiene solo asuntos del amplificador. Todo lo relativo a la <em>entrada</em> (qué interfaz, qué canal, cuánta ganancia, tamaño del búfer y frecuencia de muestreo) vive en la <a href="#input">consola de entrada</a> de la barra superior, porque el afinador y Detección en vivo escuchan por la misma entrada y nada de eso necesita un modelo cargado.</p>
       <ul>
-        <li><strong>Modelo</strong>: elige un perfil inicial (<em>Limpio inicial (A1)</em>, <em>Limpio inicial (A2)</em>, <em>Acústico inicial</em>, <em>Cálido inicial</em> o <em>Crunch inicial</em>) o <strong>Cargar .nam…</strong> para usar el tuyo. Una insignia nombra la generación del modelo cargado, y si un archivo usa un formato NAM más nuevo del que Fretling admite por completo, o trae controles integrados que Fretling aún no puede ajustar, el panel lo dice en lugar de sonar mal en silencio.</li>
+        <li><strong>Modelo</strong>: elige un preajuste (<em>Limpio</em>, <em>Overdrive</em>, <em>Distorsión</em> o <em>Acústico</em>) o <strong>Cargar .nam…</strong> para usar el tuyo. Una insignia nombra la generación del modelo cargado, y si un archivo usa un formato NAM más nuevo del que Fretling admite por completo, o trae controles integrados que Fretling aún no puede ajustar, el panel lo dice en lugar de sonar mal en silencio.</li>
         <li><strong>Monitor / Detener</strong>: inicia y detiene el monitoreo en vivo. Detener libera de verdad el micrófono; un loop que está sonando sigue sonando.</li>
         <li><strong>Ganancia de salida</strong>: nivel a la salida de la cadena del amplificador.</li>
         <li><strong>Nivel de entrada del modelo</strong> y <strong>Nivel de salida del modelo</strong>: ajuste fino alrededor del propio modelo, que es cómo compensas un perfil capturado muy caliente o muy bajo.</li>
@@ -252,14 +252,15 @@
       <figure class="shot" style="--shot-max: 850px">
         <img class="shot-light" src="../screenshots/es-419/26-amp-light.webp"
              width="1700" height="1262" loading="lazy" decoding="async"
-             alt="El panel del amplificador de guitarra con un perfil de Neural Amp Modeler cargado, los ajustes de nivel del modelo debajo y Monitor en reposo.">
+             alt="El panel del amplificador de guitarra con el preajuste Limpio cargado, su ganancia de salida debajo y Monitor en reposo.">
         <img class="shot-dark" src="../screenshots/es-419/26-amp-dark.webp"
              width="1700" height="1262" loading="lazy" decoding="async"
-             alt="El panel del amplificador de guitarra con un perfil de Neural Amp Modeler cargado, los ajustes de nivel del modelo debajo y Monitor en reposo.">
-        <figcaption class="figure-caption">El amplificador con un modelo inicial cargado, antes de encender Monitor.</figcaption>
+             alt="El panel del amplificador de guitarra con el preajuste Limpio cargado, su ganancia de salida debajo y Monitor en reposo.">
+        <figcaption class="figure-caption">El amplificador con el preajuste Limpio cargado, antes de encender Monitor.</figcaption>
       </figure>
 
       <p>Un archivo <code>.nam</code> que cargas se copia al propio almacenamiento de Fretling, así que el modelo sigue ahí después de reiniciar aunque desde entonces hayas movido o borrado el archivo del que lo cargaste.</p>
+      <p>Cada modelo copiado así aparece en el menú <strong>Modelo</strong> en la sección <strong>Tus modelos</strong>, debajo de los preajustes, así que volver a uno es una sola elección.</p>
 </section>
 
     <section class="section-card" id="input">

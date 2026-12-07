@@ -35,6 +35,7 @@ This is the Markdown mirror of the user guide. On the web the site root
 |---------|-------------|
 | [Learning Modes](learning-modes.md) | Scales, Chords, Triads — and identifying a chord from notes you place or play |
 | [Fretboard](fretboard.md) | Markers, the display bar, timeline, overlays, chord shapes, fret range, tap-to-play |
+| [Gestures](gestures.md) | Every gesture with no button of its own: fold or move a panel, reset a slider, slide the fret window, hold a note, the drum sequencer |
 | [Practice Tools](practice-tools.md) | Tuner, metronome and drums, guitar amp, looper, mixer, Live Detect |
 | [Settings](settings.md) | Every option in the sidebar: Fretboard, Audio, and Icon tabs |
 | [Free & Pro](free-and-pro.md) | What is free for good, the 14-day trial, and what the one-time Pro unlock adds |

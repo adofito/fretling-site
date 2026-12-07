@@ -21,7 +21,7 @@ most of the intermediate one:
 - The tuner, with the Needle and Bar displays.
 - The complete metronome — full tempo range, every meter and subdivision, tap tempo, three
   click sounds. No caps.
-- The mixer, all six playback instruments, chord pad layers, and all twelve app icons.
+- The mixer, all six playback instruments, chord pad layers, and all seventeen app icons.
 
 A promise worth stating plainly: **nothing that is free today moves behind the unlock
 later.**

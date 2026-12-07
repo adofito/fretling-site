@@ -16,11 +16,12 @@ listing's URLs: the **Marketing URL** is the site root (`index.html`, the produc
 | `guide.html` | The user guide's home — what Fretling does, screen anatomy, quick start, keyboard shortcuts, requirements. The App Store **Support URL** |
 | `learning-modes.html` | Scales, Chords, Triads, and identifying a chord |
 | `fretboard.html` | Markers, chip bars, timeline, overlays, chord shapes, fret range, tap-to-play |
+| `gestures.html` | Every gesture with no button of its own: folding and moving a panel, resetting a slider, sliding the fret window, holding a note, the drum sequencer |
 | `practice-tools.html` | Tuner, metronome, drum sequencer, amp, looper, mixer, Live Detect |
 | `settings.html` | Every option in the settings sidebar |
 | `free-and-pro.html` | What is free for good, and what the one-time Pro unlock adds |
 | `privacy.html` | Privacy policy |
-| `es/*.html` | The same eight pages in Latin American Spanish — see below |
+| `es/*.html` | The same nine pages in Latin American Spanish — see below |
 | `sitemap.xml`, `robots.txt` | Sixteen URLs with `hreflang` alternates, and a crawl-everything robots file |
 
 `css/styles.css` is the whole visual system, written from the app's own design tokens —

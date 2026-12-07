@@ -2,7 +2,8 @@
 
 The settings sidebar slides in from the left, opened with the button at the left end of the
 top bar. It has three tabs — **Fretboard**, **Audio**, and **Icon** — and two rows below them:
-**Fretling Pro** and **About Fretling**. It reopens on the tab you left it on.
+**Fretling Pro** and **About Fretling**. It reopens on the tab you left it on. Above the tabs,
+one row turns on [Zen Mode](fretboard.md#zen-mode).
 
 > Not everything lives in here. The settings you change constantly sit on the chip bars that
 > bracket the neck: [marker display](fretboard.md#marker-display-bar) above it,
@@ -98,9 +99,9 @@ setting above.
 
 ## Icon tab
 
-Fretling ships twelve app icons; pick one and the home screen or Dock icon changes. The
-choices are **Warm hex**, **Classic**, **Rich wood**, **Fret window**, **Blush sky**,
-**Soft aurora**, **Watercolor**, **Champagne**, **Fret monogram**, **Ember**, **Ultraviolet**,
+Fretling ships seventeen app icons; pick one and the home screen or Dock icon changes. The
+choices are **Maple neck**, **Map pin**, **Rosette**, **F-hole**, **Pickup**, **Warm hex**,
+**Classic**, **Rich wood**, **Fret window**, **Blush sky**, **Soft aurora**, **Watercolor**, **Champagne**, **Fret monogram**, **Ember**, **Ultraviolet**,
 and **Daylight**. Each is shown as a preview tile before you commit.
 
 ## The Fretling Pro row

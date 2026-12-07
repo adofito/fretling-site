@@ -243,7 +243,7 @@
 
       <p>The panel holds amp matters only. Anything about the <em>input</em> — which interface, which channel, how much gain, buffer size and sample rate — lives in the <a href="#input">input console</a> in the top bar, because the tuner and Live Detect listen through the same input and none of it needs a model loaded.</p>
       <ul>
-        <li><strong>Model</strong> — pick a starter profile — <em>Starter Clean (A1)</em>, <em>Starter Clean (A2)</em>, <em>Starter Acoustic</em>, <em>Starter Warm</em> or <em>Starter Crunch</em> — or <strong>Load .nam…</strong> to use your own. A badge names the generation of the loaded model, and if a file uses a newer NAM format than Fretling fully supports, or carries built-in controls Fretling cannot set yet, the panel says so instead of sounding wrong in silence.</li>
+        <li><strong>Model</strong> — pick a preset — <em>Clean</em>, <em>Overdrive</em>, <em>Distortion</em> or <em>Acoustic</em> — or <strong>Load .nam…</strong> to use your own. A badge names the generation of the loaded model, and if a file uses a newer NAM format than Fretling fully supports, or carries built-in controls Fretling cannot set yet, the panel says so instead of sounding wrong in silence.</li>
         <li><strong>Monitor / Stop</strong> — starts and stops live monitoring. Stopping genuinely releases the microphone; a loop that is playing keeps playing.</li>
         <li><strong>Output gain</strong> — level out of the amp path.</li>
         <li><strong>Model input level</strong> and <strong>Model output level</strong> — trim around the model itself, which is how you match a profile that was captured hot or quiet.</li>
@@ -252,14 +252,15 @@
       <figure class="shot" style="--shot-max: 850px">
         <img class="shot-light" src="screenshots/26-amp-light.webp"
              width="1700" height="1262" loading="lazy" decoding="async"
-             alt="The guitar amp panel with a Neural Amp Modeler profile loaded, the model level trims below it, and Monitor idle.">
+             alt="The guitar amp panel with the Clean preset loaded, its output gain below it, and Monitor idle.">
         <img class="shot-dark" src="screenshots/26-amp-dark.webp"
              width="1700" height="1262" loading="lazy" decoding="async"
-             alt="The guitar amp panel with a Neural Amp Modeler profile loaded, the model level trims below it, and Monitor idle.">
-        <figcaption class="figure-caption">The amp with a starter model loaded, before Monitor is turned on.</figcaption>
+             alt="The guitar amp panel with the Clean preset loaded, its output gain below it, and Monitor idle.">
+        <figcaption class="figure-caption">The amp with the Clean preset loaded, before Monitor is turned on.</figcaption>
       </figure>
 
       <p>A <code>.nam</code> file you load is copied into Fretling's own storage, so the model is still there after a relaunch even if you have since moved or deleted the file you loaded it from.</p>
+      <p>Every model copied in this way is listed in the <strong>Model</strong> menu under <strong>Your Models</strong>, below the presets, so going back to one is a single pick.</p>
 </section>
 
     <section class="section-card" id="input">

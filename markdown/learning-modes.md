@@ -262,7 +262,8 @@ it: four of your last five rounds at 80% or more.
 Press **Start**. A bar of count-in, then **Listen**: Fretling plays the rhythm once over the
 groove. Another bar of count-in, then **Your turn**: play the same rhythm on your guitar.
 Fretling listens through the microphone or your input, and only when each note starts counts,
-not which note it is. Your hits appear on the chart as they land.
+not which note it is. Through the round the neck lights the note Listen plays, in the key, if
+you want one to play. Your hits appear on the chart as they land.
 
 ### Reading the pocket report
 

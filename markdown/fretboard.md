@@ -343,3 +343,23 @@ lights the chip you are about to hit.
 
 **With VoiceOver,** each string is one control. Swipe up or down to move along it, and
 double-tap to play the note — or, in Identify, to place or remove it.
+
+## Zen Mode
+
+When you want nothing on screen but what you are playing, turn on **Zen Mode**. It hides the
+top bar, the sentence, the chip bars above and below the neck, and every open practice tool,
+and leaves the neck at its usual size.
+
+- **To enter,** choose the Zen Mode row at the top of [Settings](settings.md), under its title.
+  On the Mac, or an iPad with a keyboard, choose **View → Enter Zen Mode** or press
+  **⌃⌘Z**.
+- **What stays:** the neck, and the card above it — the timeline, the progression band, a drill
+  or a Train exercise — wherever both fit. In a window too short for both, the neck stays alone,
+  with a Play button in the corner for a lesson that plays.
+- **To leave,** click or tap the button in the top-right corner, press ⌃⌘Z again, or press Esc
+  on the Mac. Opening Settings, the progression editor or a tour brings everything back too.
+
+The tools you hid keep running: the click keeps clicking, the amp keeps sounding and a loop
+keeps playing, and each comes back where you left it. On iPad and iPhone the status bar and the
+Home indicator hide as well. Zen Mode is never remembered, so Fretling always opens with
+everything showing.

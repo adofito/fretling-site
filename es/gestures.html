@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es-419">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestos – Fretling</title>
+  <meta name="description" content="Los gestos de Fretling que no tienen botón propio: plegar y mover un panel, restablecer un deslizador, deslizar la ventana de trastes, sostener una nota y pintar el secuenciador de batería.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Fretling">
+  <meta property="og:title" content="Gestos – Fretling">
+  <meta property="og:description" content="Los gestos de Fretling que no tienen botón propio: plegar y mover un panel, restablecer un deslizador, deslizar la ventana de trastes, sostener una nota y pintar el secuenciador de batería.">
+  <meta property="og:url" content="https://www.fretling.app/es/gestures.html">
+  <meta property="og:image" content="https://www.fretling.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.fretling.app/og-image.png">
+  <link rel="canonical" href="https://www.fretling.app/es/gestures.html">
+  <link rel="alternate" hreflang="en" href="https://www.fretling.app/gestures.html">
+  <link rel="alternate" hreflang="es-419" href="https://www.fretling.app/es/gestures.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.fretling.app/gestures.html">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+  <meta name="theme-color" content="#faf7f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1a1a1a" media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="../css/styles.css">
+  <script>
+    /* Mark scripting on, and apply the stored appearance before first paint. */
+    (function () {
+      document.documentElement.className += " js";
+      try {
+        var pref = localStorage.getItem("fretling-theme");
+        if (pref === "light" || pref === "dark") {
+          document.documentElement.setAttribute("data-theme", pref);
+        }
+      } catch (e) { /* private mode */ }
+    })();
+  </script>
+</head>
+<body data-page="gestures">
+  <a href="#main" class="skip-link">Ir al contenido</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <svg class="brand-mark" width="26" height="20" viewBox="0 0 26 20" aria-hidden="true" focusable="false">
+          <line class="bm-string" x1="3" y1="5" x2="26" y2="5"/>
+          <line class="bm-string" x1="3" y1="10" x2="26" y2="10"/>
+          <line class="bm-string" x1="3" y1="15" x2="26" y2="15"/>
+          <line class="bm-fret" x1="10" y1="2.5" x2="10" y2="17.5"/>
+          <line class="bm-fret" x1="17" y1="2.5" x2="17" y2="17.5"/>
+          <line class="bm-fret" x1="24" y1="2.5" x2="24" y2="17.5"/>
+          <line class="bm-nut" x1="3" y1="2" x2="3" y2="18"/>
+          <circle class="bm-dot-a" cx="6.5" cy="10" r="2.6"/>
+          <circle class="bm-dot-b" cx="13.5" cy="5" r="2.6"/>
+          <circle class="bm-dot-c" cx="20.5" cy="15" r="2.6"/>
+        </svg>
+        Fretling
+      </a>
+      <nav class="chip-nav" aria-label="Secciones de la guía">
+        <ul>
+          <li><a href="guide.html" data-mark="guide">Guía</a></li>
+          <li><a href="learning-modes.html" data-mark="modes">Modos de aprendizaje</a></li>
+          <li><a href="fretboard.html" data-mark="fretboard">Diapasón</a></li>
+          <li><a href="practice-tools.html" data-mark="tools">Herramientas de práctica</a></li>
+          <li><a href="settings.html" data-mark="settings">Configuración</a></li>
+          <li><a href="free-and-pro.html" data-mark="pro">Gratis y Pro</a></li>
+        </ul>
+      </nav>
+      <div class="header-controls">
+        <div class="theme-control" data-menu="theme">
+          <button type="button" class="theme-button" aria-haspopup="listbox" aria-expanded="false" aria-label="Apariencia">
+            <span data-theme-label>Sistema</span>
+            <svg class="chev" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="chip-menu chip-menu--end" role="listbox" aria-label="Apariencia" hidden></div>
+        </div>
+        <a class="lang-switch" href="../gestures.html" hreflang="en" lang="en" aria-label="English version">English</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <h1>Gestos</h1>
+    <p class="lede">Algunos controles de Fretling no tienen botón propio: un doble clic, un arrastre o mantener presionado hacen el trabajo. Esta página muestra cada uno. Un doble clic en la Mac es un doble toque en iPad y iPhone.</p>
+
+    <nav class="toc" aria-label="Índice">
+      <h2>En esta página</h2>
+      <ul>
+        <li><a href="#fold-a-panel">Plegar un panel</a></li>
+        <li><a href="#move-a-panel">Mover un panel</a></li>
+        <li><a href="#reset-a-slider">Restablecer un deslizador</a></li>
+        <li><a href="#fret-window">Deslizar la ventana de trastes</a></li>
+        <li><a href="#hold-a-note">Sostener una nota</a></li>
+        <li><a href="#drum-sequencer">Pintar el secuenciador de batería</a></li>
+      </ul>
+    </nav>
+
+    <section class="section-card" id="fold-a-panel">
+      <h2>Plegar un panel</h2>
+      <p>Haz doble clic en el encabezado de un panel para plegarlo a una tira de una fila que mantiene activos su control principal y su lectura. Haz doble clic en el nombre de la tira para abrirlo de nuevo. El chevrón junto al botón de cerrar hace lo mismo.</p>
+      <figure class="shot">
+        <img class="shot-light" src="../screenshots/es-419/31-minimized-strips-light.webp"
+             width="1700" height="1262" loading="lazy" decoding="async"
+             alt="Varios paneles de herramientas de práctica plegados a tiras de una fila apiladas en el borde de la pantalla, cada uno mostrando aún su lectura en vivo.">
+        <img class="shot-dark" src="../screenshots/es-419/31-minimized-strips-dark.webp"
+             width="1700" height="1262" loading="lazy" decoding="async"
+             alt="Varios paneles de herramientas de práctica plegados a tiras de una fila apiladas en el borde de la pantalla, cada uno mostrando aún su lectura en vivo.">
+        <figcaption class="figure-caption">Plegados a tiras: fuera del camino, aún funcionando.</figcaption>
+      </figure>
+    </section>
+
+    <section class="section-card" id="move-a-panel">
+      <h2>Mover un panel</h2>
+      <p>Arrastra un panel por su encabezado para quitarlo del camino. Cada uno recuerda dónde lo dejaste, y cada encabezado también ofrece la acción Restablecer posición para VoiceOver.</p>
+      <figure class="shot">
+        <img class="shot-light" src="../screenshots/es-419/34-modules-studio-light.webp"
+             width="1936" height="1356" loading="lazy" decoding="async"
+             alt="El afinador y el metrónomo abiertos uno junto al otro sobre el mástil con el acabado Estudio: cajas de grafito con frentes de acero cepillado, el afinador leyendo un A bajo y el metrónomo en 120 BPM con la batería.">
+        <img class="shot-dark" src="../screenshots/es-419/34-modules-studio-dark.webp"
+             width="1936" height="1356" loading="lazy" decoding="async"
+             alt="El afinador y el metrónomo abiertos uno junto al otro sobre el mástil con el acabado Estudio: cajas de grafito con frentes de acero cepillado, el afinador leyendo un A bajo y el metrónomo en 120 BPM con la batería.">
+        <figcaption class="figure-caption">El acabado Estudio, fijado sobre el lienzo claro.</figcaption>
+      </figure>
+    </section>
+
+    <section class="section-card" id="reset-a-slider">
+      <h2>Restablecer un deslizador</h2>
+      <p>Haz doble clic en cualquier deslizador para devolverlo a su valor predeterminado. En la Mac, la etiqueta de ayuda del deslizador dice cuál es.</p>
+      <figure class="shot" style="--shot-max: 850px">
+        <img class="shot-light" src="../screenshots/es-419/29-mixer-light.webp"
+             width="1700" height="1262" loading="lazy" decoding="async"
+             alt="El panel del mezclador con un canal para cada voz, uno de ellos silenciado y con su insignia encendida.">
+        <img class="shot-dark" src="../screenshots/es-419/29-mixer-dark.webp"
+             width="1700" height="1262" loading="lazy" decoding="async"
+             alt="El panel del mezclador con un canal para cada voz, uno de ellos silenciado y con su insignia encendida.">
+        <figcaption class="figure-caption">El mezclador, con el clic silenciado: la insignia te recuerda por qué está mudo.</figcaption>
+      </figure>
+    </section>
+
+    <section class="section-card" id="fret-window">
+      <h2>Deslizar la ventana de trastes</h2>
+      <p>Con Rango de trastes en Limitado, arrastra una pestaña para mover ese extremo de la ventana, o arrastra los números de traste entre las pestañas para deslizar toda la ventana a lo largo del mástil. Haz doble clic en una pestaña para abrir la ventana hasta ese extremo del diapasón.</p>
+      <figure class="shot">
+        <img class="shot-light" src="../screenshots/es-419/18-fret-range-limiter-light.webp"
+             width="1936" height="636" loading="lazy" decoding="async"
+             alt="El mástil con una ventana de posición enmarcada sobre los trastes cinco a nueve, sus trastes límite marcados como chips azules en la fila de números y los trastes de fuera atenuados y vacíos.">
+        <img class="shot-dark" src="../screenshots/es-419/18-fret-range-limiter-dark.webp"
+             width="1936" height="636" loading="lazy" decoding="async"
+             alt="El mástil con una ventana de posición enmarcada sobre los trastes cinco a nueve, sus trastes límite marcados como chips azules en la fila de números y los trastes de fuera atenuados y vacíos.">
+        <figcaption class="figure-caption">Rango de trastes en Limitado: la ventana enmarcada en el mástil, con sus límites nombrados 5 y 9.</figcaption>
+      </figure>
+    </section>
+
+    <section class="section-card" id="hold-a-note">
+      <h2>Sostener una nota</h2>
+      <p>Mantén presionado un marcador para sostener su nota hasta que sueltes; un toque rápido igual suena al menos un segundo y medio. Deslizarte fuera de una nota la detiene al instante, como al levantar el dedo del traste.</p>
+      <p>En iPad y iPhone puedes mantener varias notas a la vez para hacer sonar un acorde, y deslizarte por una cuerda para mover la nota que suena con el dedo.</p>
+    </section>
+
+    <section class="section-card" id="drum-sequencer">
+      <h2>Pintar el secuenciador de batería</h2>
+      <ul>
+        <li>Toca una celda vacía para activarla al máximo; toca dos veces una celda para borrarla.</li>
+        <li>Arrastra hacia arriba o abajo sobre una celda para subir o bajar su nivel, o arrastra a lo largo de la fila para pintar ese nivel en cada celda que cruces.</li>
+        <li>En la Mac, haz clic derecho en una celda para elegir Completo, 75, 50, 25 o No.</li>
+        <li>Haz clic derecho, o mantén presionado, el nombre de una pista para Llenar fila, Acentuar pulsos o Borrar fila.</li>
+      </ul>
+      <figure class="shot" style="--shot-max: 500px">
+        <img class="shot-light" src="../screenshots/es-419/25-drum-sequencer-light.webp"
+             width="1496" height="1130" loading="lazy" decoding="async"
+             alt="El editor de patrones de batería con seis pistas sobre una cuadrícula de pasos; el relleno de cada celda encendida muestra qué tan fuerte cae ese golpe.">
+        <img class="shot-dark" src="../screenshots/es-419/25-drum-sequencer-dark.webp"
+             width="1496" height="1130" loading="lazy" decoding="async"
+             alt="El editor de patrones de batería con seis pistas sobre una cuadrícula de pasos; el relleno de cada celda encendida muestra qué tan fuerte cae ese golpe.">
+        <figcaption class="figure-caption">El secuenciador de batería. Las ediciones suenan en vivo; Guardar conserva un patrón en tu biblioteca.</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Fretling — Scale Tones and Chords. Guía del usuario de la versión 1.5.</p>
+      <p><a href="guide.html">Inicio de la guía</a> &middot; <a href="privacy.html">Privacidad</a> &middot; <a href="index.html">Inicio</a> &middot; <a href="mailto:fretlingapp@gmail.com?subject=Fretling%20support">Contacto</a></p>
+    </div>
+  </footer>
+
+  <script src="../js/site.js" defer></script>
+</body>
+</html>
