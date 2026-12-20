@@ -30,6 +30,14 @@ tool from the top bar when its panel is already up *raises* it rather than doing
 panel lost under three others comes back to the front. Each header also carries a **Reset
 position** action for VoiceOver, for a panel that has ended up somewhere unreachable.
 
+**On a Mac, a panel can live in its own window.** Each header has an **Open in Window**
+button beside the fold and close buttons. Press it and the panel leaves the canvas for a
+small window of its own, which stays on top of other apps, so a tuner or a metronome stays in
+view over your DAW. Drag it by its header, fold it as before, and close it with its close
+button or ⌘W. **Put Back** returns the panel to its place on the canvas. While a tool lives in
+its window, its top-bar icon opens that window. A panel that was in a window when you quit
+opens there again at the next launch, and closing the main window closes them all.
+
 ## Tuner
 
 A chromatic tuner that listens through your microphone or audio interface. It names the note
@@ -223,10 +231,12 @@ Every slider has tick marks, a dB readout, and a double-click reset back to its 
 
 ## Looper
 
-Record a phrase and play over it. The looper sits on the amp's monitoring path, so **turn
-Monitor on in the amp first** — the looper says as much if you have not. Once a loop exists
-it keeps playing on its own: turning Monitor off releases the microphone but leaves the loop
-running, and Play brings it back even with the amp down.
+Record a phrase and play over it, with the amp on or off. With the amp on, the looper
+records the amp's sound. With the amp off, it records your input clean: through an interface
+you hear yourself as you play, and through the built-in microphone you don't, so nothing
+feeds back. **Use headphones with the built-in microphone**, or the loop playing from the
+speaker gets into your overdubs; the looper reminds you. Once a loop exists it keeps playing
+on its own, and Play brings it back even with the amp off.
 
 One big button drives the take, and its label always says what it will do next:
 

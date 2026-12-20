@@ -43,7 +43,7 @@ sidebar.
 |-------|-------|--------------|
 | **Frets** | − / + | How many frets the neck draws, from 12 to 22 — set it to match your own guitar. The default is 15. This is the one group that is a stepper rather than a row of chips, and it leads the bar because it describes the board rather than the markers standing on it. |
 | **Labels** | Notes / Intervals / None | *Notes* prints note names (G, A♯). *Intervals* prints each note's interval from the root — R, m2, M2, m3, M3, P4, T for the tritone, P5, m6, M6, m7, M7. *None* leaves bare dots — useful for testing yourself. |
-| **Shapes** | Circles / Intervals | *Circles* draws every marker the same. *Intervals* gives each degree its own outline, counting corners — a circle for the root, three for a 3rd, up to seven for a 7th — so the root reads differently from a third even in Gray. The **?** after the two chips opens *What the markers mean*: a key to every mark the neck draws in the learn mode you are in — *Scale note* and *Key root* in Scales — and, with Shapes on Intervals, the ladder of outlines. |
+| **Shapes** | Circles / Degrees | *Circles* draws every marker the same. *Degrees* gives each degree its own outline, counting corners — a circle for the root, three for a 3rd, up to seven for a 7th — so the root reads differently from a third even in Gray. The **?** after the two chips opens *What the markers mean*: a key to every mark the neck draws in the learn mode you are in — *Scale note* and *Key root* in Scales — and, with Shapes on Degrees, the ladder of outlines. |
 | **Colors** | Color / Gray | *Color* gives each interval its own color, so a degree is recognizable before you read it. *Gray* makes every marker the same, which keeps shapes and geometry in focus. |
 
 Every group except **Frets** is radio-style: one chip is lit, and tapping the lit chip does
@@ -63,7 +63,7 @@ put while the rest of the row scrolls. When the card plays something, such as a 
 a Play button sits beside the chip, so you can start and stop it without opening the panel.
 Closing the panel never stops anything that is playing.
 
-**The defaults** are Labels *Notes*, Shapes *Intervals* and Colors *Color*, on 15 frets. Every
+**The defaults** are Labels *Notes*, Shapes *Degrees* and Colors *Color*, on 15 frets. Every
 one of them is remembered between launches.
 
 **How the interval shapes are built:** they are a ladder, not a set of glyphs to memorize.

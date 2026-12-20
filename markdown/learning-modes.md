@@ -225,8 +225,9 @@ From a reading you can:
 
 - **Hear** — play that chord on your Playback instrument: Fretling's own voicing of the
   name, not the notes you placed.
-- **Voicings** — draw up to three playable fingerings for that name on the neck; press it again
-  to hide them.
+- **Voicings** — draw every fingering the neck holds for that name. A strip under the neck
+  switches between **All shapes** and **Nearest my notes**, the three closest to the notes you
+  placed. Press Voicings again to hide them.
 - **Chord Atlas** — leave identify for learn's Chords mode, with this reading as the
   chord. The Atlas itself stays closed; tap the chord in the sentence to open it.
 

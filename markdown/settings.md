@@ -1,8 +1,8 @@
 # Settings
 
 The settings sidebar slides in from the left, opened with the button at the left end of the
-top bar. It has three tabs — **Fretboard**, **Audio**, and **Icon** — and two rows below them:
-**Fretling Pro** and **About Fretling**. It reopens on the tab you left it on. Above the tabs,
+top bar. It has three tabs — **Fretboard**, **Audio**, and **Icon** — and three rows below them:
+**Fretling Pro**, **Fretling Help**, which opens this guide, and **About Fretling**. It reopens on the tab you left it on. Above the tabs,
 one row turns on [Zen Mode](fretboard.md#zen-mode).
 
 > Not everything lives in here. The settings you change constantly sit on the chip bars that
@@ -121,8 +121,8 @@ restores from the same place the purchase happens.
 ## About and tips
 
 At the bottom of the sidebar, **About Fretling** opens a screen with the version and build
-number, a plain-language privacy summary, and seven credits for the open-source work Fretling
-is built on: the chord fingering database, the **two** sound sources behind instrument
+number, a plain-language privacy summary, and credits for the open-source work Fretling
+is built on, among them the chord fingering database, the **two** sound sources behind instrument
 playback (the FreePats General MIDI set and GeneralUser GS), the recorded drum kit behind the
 Drums pack, and the Neural Amp Modeler engine with its two dependencies.
 
